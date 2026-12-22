@@ -41,4 +41,4 @@ Python (pandas, seaborn) • SQL (MySQL) • Power BI • PowerPoint
 - Some outliers (pitch duration, income, trips) were kept in the data.
 
 ## Author
-[Aasif Iqbal] | [www.linkedin.com/in/aasif-iqbal-9a2725276]
+[Aasif Iqbal] | (www.linkedin.com/in/aasif-iqbal-9a2725276)
