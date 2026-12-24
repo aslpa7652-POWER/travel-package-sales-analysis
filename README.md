@@ -3,7 +3,15 @@
 **Business question:** Which customers buy a travel package, and who should the sales team target?
 
 ## Tools
-Python (pandas, seaborn) • SQL (MySQL) • Power BI • PowerPoint
+Python (pandas, seaborn) • SQL (MySQL) • Power BI • Excel • PowerPoint
+
+## Dashboards
+
+### Power BI
+![Power BI Dashboard](Dashboard%20images/images_powerbi_dashboard.png)
+
+### Excel
+![Excel Dashboard](Dashboard%20images/image_excel_dashboard.png.png)
 
 ## Project Files
 | File | What it is |
@@ -13,12 +21,14 @@ Python (pandas, seaborn) • SQL (MySQL) • Power BI • PowerPoint
 | `cleaned_travel_data (1).csv` | Cleaned data (no missing values) |
 | `TRAVEL_DATASET_7_PROJECT.sql` | SQL queries for business questions |
 | `travel_data_project_8 fully updated.pbix` | Power BI dashboard |
+| `excel/Travel_Dashboard.xlsx` | Excel dashboard (pivot tables, charts, slicers) |
 | `travel_project_gamma_finall.pptx` | Project presentation |
 
 ## Project Steps
-1. **Data cleaning (Python):** filled missing values (median for numbers, most common value for categories), fixed spelling ("Fe Male" → Female, "Unmarried" → Single), converted 0/1 to No/Yes.
+1. **Data cleaning (Python):** filled missing values (median for numbers, most common value for categories), fixed spelling ("Fe Male" → Female, "Unmarried" → Single), converted ProdTaken and OwnCar from 0/1 to No/Yes.
 2. **Analysis (SQL):** calculated conversion rate by age, income, passport, marital status, designation, follow-ups and more.
 3. **Dashboard (Power BI):** KPI cards, slicers and charts for easy filtering.
+4. **Dashboard (Excel):** rebuilt the same dashboard with pivot tables, charts and slicers. Passport is shown as Yes/No instead of 1/0. Results match the Power BI dashboard.
 
 ## Key Findings
 - Overall conversion rate: **18.8%** (920 of 4,888 customers)
@@ -40,5 +50,5 @@ Python (pandas, seaborn) • SQL (MySQL) • Power BI • PowerPoint
 - Some groups are small (for example age 18-24).
 - Some outliers (pitch duration, income, trips) were kept in the data.
 
-## Author
-[Aasif Iqbal] | (www.linkedin.com/in/aasif-iqbal-9a2725276)
+## Author  
+[Aasif Iqbal](https://www.linkedin.com/in/aasif-iqbal-9a2725276)
